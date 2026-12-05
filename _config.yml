@@ -181,6 +181,9 @@ exclude:
   - Rakefile
   - README
   - tmp
+  - .agents
+  - .licenses
+  - tmp_curadoria
 keep_files:
   - .git
   - .svn

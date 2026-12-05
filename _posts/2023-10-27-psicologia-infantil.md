@@ -65,3 +65,14 @@ Tradução livre por Amanda Freitas:
 ## [Cosleeping and Biological Imperatives: Why Human Babies Do Not and Should Not Sleep Alone, by James J. McKenna. in Neuroanthropology [online], 2008.](https://neuroanthropology.net/2008/12/21/cosleeping-and-biological-imperatives-why-human-babies-do-not-and-should-not-sleep-alone/)
 
 ## [Why Babies Should Never Sleep Alone: A Review of the Cosleeping Controversy in Relationship to SIDS, Breastfeeding and Bedsharing, by James J. McKenna and Thomas McDade. Pediatric Respiratory Reviews 6: 134-152. 2005.](https://cosleeping.nd.edu/assets/31970/mckenna_why_babies_should_n.pdf)
+
+## [Toddler Screen Use Before Bed and Its Effect on Sleep and Attention: A Randomized Clinical Trial (Uso de telas por crianças pequenas antes de dormir e seu efeito no sono e na atenção)](https://doi.org/10.1001/jamapediatrics.2024.3997)
+
+PICKARD, H. et al. Toddler Screen Use Before Bed and Its Effect on Sleep and Attention: A Randomized Clinical Trial. JAMA Pediatrics, v. 178, n. 12, p. 1270-1279, 2024. DOI: 10.1001/jamapediatrics.2024.3997.
+
+Trecho em tradução livre:
+
+> 💬 *"Neste ensaio clínico randomizado conduzido no Reino Unido com 105 famílias de crianças de 16 a 30 meses que utilizavam telas na hora anterior ao sono, os cuidadores do grupo de intervenção (PASTI) removeram as telas antes de dormir durante 7 semanas e as substituíram por atividades de uma caixa de rotina noturna (como leitura e quebra-cabeças). O ensaio demonstrou alta viabilidade, com 99% de retenção e 94% de adesão das famílias."*
+
+> 💬 *"A intervenção mostrou melhorias pequenas a moderadas medidas objetivamente por actigrafia na eficiência do sono e redução dos despertares noturnos, sem efeito observável nas medidas objetivas de atenção. Os resultados confirmam que, em consonância com as recomendações pediátricas, remover o uso de telas antes de dormir em crianças pequenas é viável e apresentou benefícios preliminares modestos para o sono."*
+

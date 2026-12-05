@@ -27,3 +27,7 @@ codekit-config.json
 .sass-cache
 _asset_bundler_cache
 _site
+
+# Curadoria científica (caches temporários e licenças de plugins)
+.licenses/
+tmp_curadoria/
